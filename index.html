@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andalane - Solusi Pertanian Terpercaya</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            /* Mengambil warna dari Logo */
+            --primary-green: #2CB656; 
+            --dark-green: #1e853d;
+            --accent-gold: #D4AF37;
+            --bg-color: #f4fcf6;
+            --text-color: #333;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            background-image: radial-gradient(#e0f2e3 1px, transparent 1px);
+            background-size: 20px 20px;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 480px; /* Ukuran standar layar HP */
+            padding: 40px 20px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            min-height: 100vh;
+        }
+
+        /* Styling Logo */
+        .logo-wrapper {
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .logo-img {
+            max-width: 250px;
+            height: auto;
+            drop-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .tagline {
+            font-size: 16px;
+            color: #666;
+            margin-bottom: 30px;
+            font-weight: 500;
+        }
+
+        /* Styling Tombol Link */
+        .link-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; /* Agar ikon dan teks rapi */
+            text-decoration: none;
+            background-color: white;
+            color: var(--dark-green);
+            padding: 18px 25px;
+            border-radius: 50px;
+            border: 2px solid var(--primary-green);
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            background-color: var(--primary-green);
+            color: white;
+            box-shadow: 0 8px 15px rgba(44, 182, 86, 0.3);
+            border-color: var(--primary-green);
+        }
+
+        .btn i {
+            font-size: 20px;
+        }
+        
+        /* Khusus Tombol Website Utama */
+        .btn-main {
+            background-color: var(--primary-green);
+            color: white;
+            border: 2px solid var(--accent-gold);
+        }
+        .btn-main:hover {
+            background-color: var(--dark-green);
+        }
+
+        /* Section Title */
+        .section-title {
+            margin: 25px 0 15px 0;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-gold);
+            font-weight: bold;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: var(--accent-gold);
+            margin: 5px auto 0;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            margin-top: 40px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .social-link {
+            text-decoration: none;
+            color: var(--dark-green);
+            font-size: 28px;
+            transition: transform 0.3s;
+        }
+
+        .social-link:hover {
+            transform: scale(1.2);
+            color: var(--accent-gold);
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 12px;
+            color: #888;
+        }
+
+        /* Animasi */
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-wrapper">
+            <img src="Logo Gold.png" alt="Logo Andalane" class="logo-img">
+        </div>
+
+        <p class="tagline">Sahabat Petani, Hasil Pasti.</p>
+
+        <div class="link-group">
+            <a href="https://www.andalane.com" target="_blank" class="btn btn-main">
+                <i class="fas fa-globe"></i>
+                <span>Kunjungi Website Resmi</span>
+                <i class="fas fa-arrow-right" style="opacity: 0;"></i> </a>
+
+            <div class="section-title">Hubungi CS Wilayah</div>
+
+            <a href="https://wa.me/6281234567890" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>CS Purbalingga</span>
+                <i class="fas fa-chevron-right" style="font-size: 12px;"></i>
+            </a>
+
+            <a href="https://wa.me/6281234567891" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>CS Bandung</span>
+                <i class="fas fa-chevron-right" style="font-size: 12px;"></i>
+            </a>
+
+            <a href="https://wa.me/6281234567892" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>CS Karawang</span>
+                <i class="fas fa-chevron-right" style="font-size: 12px;"></i>
+            </a>
+
+            <a href="https://wa.me/6281234567893" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>CS Banjarnegara</span>
+                <i class="fas fa-chevron-right" style="font-size: 12px;"></i>
+            </a>
+
+            <a href="https://wa.me/6281234567894" target="_blank" class="btn">
+                <i class="fab fa-whatsapp"></i>
+                <span>CS Jawa Timur</span>
+                <i class="fas fa-chevron-right" style="font-size: 12px;"></i>
+            </a>
+        </div>
+
+        <div class="social-icons">
+            <a href="https://facebook.com/andalane" target="_blank" class="social-link" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://instagram.com/andalane" target="_blank" class="social-link" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://tiktok.com/@andalane" target="_blank" class="social-link" title="TikTok">
+                <i class="fab fa-tiktok"></i>
+            </a>
+        </div>
+
+        <footer>
+            &copy; 2024 Andalane. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
